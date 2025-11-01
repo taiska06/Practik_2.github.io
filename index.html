@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Демо Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jura:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<nav class="navbar navbar-expand-lg px-5">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="лого_Монтажная область 1 1.png" alt="Logo" height="50">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle custom-dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Каталог
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#VR">VR</a></li>
+                            <li><a class="dropdown-item" href="#PlayStation">PlayStation</a></li>
+                            <li><a class="dropdown-item" href="#Notenook">Ноутбуки</a></li>
+                            <li><a class="dropdown-item" href="#Komp">Компьютеры</a></li>
+                        </ul>
+                    </li>
+        <li class="nav-item"><a class="nav-link text-light" href="#Kontact">Контакты</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#AboutUs">О нас</a></li>
+        <li class="nav-item"><span class="nav-link text-light">+7 (969)-048-01-91</span></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-0">
+  <div class="row">
+    <div class="col-lg-10 fon">
+      <div class="p-2 h-150 position-relative">
+        <h1 class="text-white mt-5">АРЕНДА ИГРОВОЙ <br>И ОФИСНОЙ ТЕХНИКИ</h1>
+        <p class="text-light w-50">
+          Аренда игровой и офисной техники позволяет временно использовать современное оборудование без покупки
+          аренда игровой и офисной техники позволяет временно использовать современное оборудование без покупки
+        </p>
+        <img class="custom-image" src="человек экран1 2.png">
+        <form class="d-flex gap-1 mt-5">
+          <input type="text" class="form-control w-50 h-40" placeholder="+7 (...) ... ... ...">
+          <button type="button" class="btn-secondary button" data-toggle="tooltip" data-html="true" title="Нажмите, чтобы заказать">
+            Заказать
+          </button>
+        </form>
+
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <script>
+          $(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+          });
+        </script>
+      </div>
+    </div>
+
+    <div class="col-lg-2">
+      <div class="d-flex flex-column gap-2">
+        <div class="row g-2"> 
+          <div class="col-6 col-lg-12">
+            <div class="card text-white position-relative">
+              <a href="#VR"><img src="vr.png" class="card-img-top" alt="VR"></a>
+              <div class="card-body py-2">
+                <p>VR</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-12">
+            <div class="card text-white position-relative">
+              <a href="#VR"><img src="pk.png" class="card-img-top" alt="Computers"></a>
+              <div class="card-body py-2">
+                <p>COMPUTERS</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-12">
+            <div class="card text-white position-relative">
+               <a href="#PlayStation"><img src="ps.png" class="card-img-top" alt="Playstation"></a>
+              <div class="card-body py-2">
+                <p>PLAYSTATION</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-12">
+            <div class="card text-white position-relative">
+              <a href="#PlayStation"><img src="notebook.png" alt="Laptops" class="card-img-top"></a>
+              <div class="card-body py-2">
+                <p>LAPTOPS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-lg mt-4 p-2">
+  <h1 id="AboutUs">О НАС</h1>
+    <div class="row g-4">
+        <div class="col-lg-3 col-md-6 d-flex">
+            <div class="custom-box w-100 d-flex flex-column justify-content-center">
+                <div class="big-number">5 ЛЕТ</div>
+                <div class="description">Работаем на рынке</div>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 d-flex">
+            <div class="custom-box w-100 d-flex flex-column justify-content-center">
+                <div class="big-number">500+</div>
+                <div class="description">Выполненных заказов</div>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 d-flex">
+            <div class="custom-box w-100 d-flex flex-column justify-content-center">
+                <div class="big-number">95%</div>
+                <div class="description">Оборудование без залога</div>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 d-flex">
+            <div class="custom-box w-100 d-flex flex-column justify-content-center">
+                <div class="big-number">2 ЧАСА</div>
+                <div class="description">Среднее время доставки</div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-lg-12 d-flex flex-column">
+            <div class="right-block h-100 d-flex flex-column justify-content-between">
+                <div>
+                    <h1>ШИРОКИЙ ВЫБОР</h1>
+                    <p class="w-50">
+                        Исследуйте новые горизонты с нашей арендой игровых приставок, мощных ноутбуков, VR-гарнитур, высокопроизводительных компьютеров.
+                    </p>
+                    <button type="button" class="btn-primary button mt-4" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Посмотреть оборудование
+                            </button>
+
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                <div class="modal-dialog">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h5 class="modal-title text-black" id="exampleModalLabel">Спасибо, что выбираете нас</h5>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="modal-content" role="status">
+                                              <span class="text-black">У нас есть все для вашей работы и вашего отдыха</span>
+                                            </div>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                      
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-5 "> 
+    <div class="row align-items-center fon col-lg-12 ">
+        <div class="col-md-4"> 
+            <img src="человек2.png" class="img-fluid custom-image2" alt="Технологии">
+        </div>
+        <div class="col-md-4"> 
+            <h1 class="mb-3">ПОГРУЗИСЬ</h1>
+            <p class="mb-0">в уникальный мир технологий</p>
+        </div>
+    </div>
+</div>
+
+ <div class="container">
+    <div class="row mb-4">
+      <div class="col-12">
+        <h1 class="page-title" id="VR">VR</h1>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-4 col-sm-6 col-card">
+        <div class="product-card h-100">
+          <div class="product-img-wrap">
+            <img class="product-img" src="1.png" alt="Quest 3">
+          </div>
+          <div class="card-content">
+            <div>
+              <div class="product-title">Quest 3</div>
+              <div class="product-price">от 3500 руб.</div>
+            </div>
+            <button class="rent-btn">Арендовать</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 col-sm-6 col-card">
+        <div class="product-card h-100">
+          <div class="product-img-wrap">
+            <img class="product-img" src="10.png" alt="Quest 3S">
+          </div>
+          <div class="card-content">
+            <div>
+              <div class="product-title">Quest 3S</div>
+              <div class="product-price">от 2700 руб.</div>
+            </div>
+            <button class="rent-btn">Арендовать</button>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="col-md-4 col-sm-6 col-card">
+        <div class="product-card h-100">
+          <div class="product-img-wrap">
+            <img class="product-img" src="11.png" alt="Quest 2">
+          </div>
+          <div class="card-content">
+            <div>
+              <div class="product-title">Quest 2</div>
+              <div class="product-price">от 1900 руб.</div>
+            </div>
+
+            <button class="rent-btn">Арендовать</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<div class="container-fluid">
+  <div class="container">
+    <h1 class="text-white mb-5" id="PlayStation">PLAYSTATION</h1>
+    <div class="row g-4 justify-content-center">
+      <div class="row">
+      <div class="col-md-6 col-sm-6 col-card">
+        <div class="product-card h-100">
+          <div class="product-img-wrap">
+       
+            <img class="product-img" src="Креатив без названия (6).png" alt="Quest 3">
+          </div>
+
+          <div class="card-content">
+            <div>
+              <div class="product-title">Quest 3</div>
+              <div class="product-price">от 3500 руб.</div>
+            </div>
+
+            <button class="rent-btn">Арендовать</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-6 col-sm-6 col-card">
+        <div class="product-card h-100">
+          <div class="product-img-wrap">
+            <img class="product-img" src="Креатив без названия (7).png" alt="Quest 3S">
+          </div>
+
+          <div class="card-content">
+            <div>
+              <div class="product-title">Quest 3S</div>
+              <div class="product-price">от 2700 руб.</div>
+            </div>
+            <button class="rent-btn">Арендовать</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container py-5">
+    <div class="mb-4">
+        <h1 id="Kontact">КОНТАКТЫ</h1>
+    </div>
+    <div class="row g-5">
+        <div class="col-md-6">
+            <div class="d-flex contact-card h-100 fon">
+                <img src="phone.png" class="contact-img custom-image3"  alt="Contact">
+                <div class="contact-info flex-grow-1 d-flex flex-column justify-content-center">
+                    <div class="mb-2" >
+                        +7 (969)-048-01-91 <br>
+                        polinagru.job@gmail.com
+                    </div>
+                    <div class="social-icons mt-4">
+                        <i class="bi bi-telegram"></i>
+                        <i class="bi bi-whatsapp"></i>
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <ul class="nav nav-pills mb-2" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link btn " id="pills-adres1-tab" data-bs-toggle="pill" data-bs-target="#pills-adres1" type="button" role="tab">Адрес 1</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link btn" id="pills-adres2-tab" data-bs-toggle="pill" data-bs-target="#pills-adres2" type="button" role="tab">Адрес 2</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link btn" id="pills-adres3-tab" data-bs-toggle="pill" data-bs-target="#pills-adres3" type="button" role="tab">Адрес 3</button>
+                </li>
+            </ul>
+            <div class="tab-content address-box" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-adres1" role="tabpanel">ул. Вильнюсская, д. 7/2</div>
+                <div class="tab-pane fade" id="pills-adres2" role="tabpanel">ул. Пушкина, дом Калатушкина</div>
+                <div class="tab-pane fade" id="pills-adres3" role="tabpanel">ул. Веселая, д.5</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="container py-5 text-white">
+  <h1 class="mb-5">ОТЗЫВЫ</h1>
+  <div class="row justify-content-center">
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <div class="d-flex flex-column align-items-center">
+                <div class="stars">
+                    <span>⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="testimonial-text">Хороший опыт аренды. Компьютер мощный, идеально подошел для работы. Рекомендую!</p>
+                <p class="testimonial-author">Александр</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+                <div class="stars">
+                    <span>⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="testimonial-text">Очень доволен арендой! PlayStation была в идеальном состоянии, а доставка и возврат прошли быстро и удобно.</p>
+                <p class="testimonial-author">Артем</p>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+</div>
+</div>
+
+
+<div class="container mt-5">
+  <h1 class="mb-4 text-white">ВОПРОСЫ И ОТВЕТЫ</h1>
+ <div class="accordion" id="accordionPanelsStayOpenExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+      <button class="accordion-button text-black btn_end" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+        Как сделать заказ?
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show " aria-labelledby="panelsStayOpen-headingOne">
+      <div class="accordion-body">
+        Позвоните по указанному на сайте номеру  (8 999 877-80-88) или оставьте заявку на сайте, чтобы мы могли с вами связаться.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+      <button class="accordion-button collapsed  btn_end" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+        Как заключается договор?
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse " aria-labelledby="panelsStayOpen-headingTwo">
+      <div class="accordion-body">
+         Позвоните по указанному на сайте номеру  (8 999 877-80-88) или оставьте заявку на сайте, чтобы мы могли с вами связаться.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+      <button class="accordion-button collapsed btn_end" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+        Нужно ли оставлять залог?
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingThree">
+      <div class="accordion-body">
+        Позвоните по указанному на сайте номеру  (8 999 877-80-88) или оставьте заявку на сайте, чтобы мы могли с вами связаться.
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+
+
+<footer class="text-light py-5">
+  <div class="container">
+    <div class="row align-items-start">
+
+      <div class="col-md-4 mb-4 mb-md-0">
+        <div>+7 (969)-048-01-91 <br> polinagru.job@gmail.com</div>
+        <br>
+        <div>г. Москва, метро "Ясенево",<br>ул. Вильнюсская, дом 2/2</div>
+        <div>ул. Вольная, д. 28/4 к.1</div>
+        <div>Новосясеневский проспект, д. 21, к.1</div>
+      </div>
+      
+      <div class="col-md-4 mb-4 mb-md-0 text-center">
+         <div class="social-icons mt-4">
+                        <i class="bi bi-telegram"></i>
+                        <i class="bi bi-whatsapp"></i>
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+      </div>
+      <div class="col-md-4 text-md-right text-center">
+        <small>
+          Изображения взяты из Freepik<br>
+          <a href="https://www.freepik.com" target="_blank" class="text-light">www.freepik.com</a>
+        </small>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+
+</html>
